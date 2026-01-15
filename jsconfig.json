@@ -1,0 +1,9 @@
+{
+    "compiler Options":{
+        "baseUrl":".",
+        "paths":{
+            "#*":["src/*"]
+        }
+    },
+    "include":["src"]
+}
